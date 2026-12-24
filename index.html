@@ -12,6 +12,7 @@
 :root{color-scheme:light dark;--grass:#1f6b3a;--bg:light-dark(#fbfcf2,#10201a);--card:light-dark(#fff,#1a3026);--ink:light-dark(#17301f,#eef6e6);--sub:light-dark(#526a58,#a9c0ae);--line:light-dark(#d5e0cc,#2f4a3b);--pink:#ff6f91}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
+@media(display-mode:standalone){html,body{height:100vh}header{padding-top:calc(env(safe-area-inset-top) + 24px)!important}}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,"PingFang TC","Noto Sans TC","Noto Sans CJK TC",sans-serif;display:flex;flex-direction:column;overflow:hidden;-webkit-tap-highlight-color:transparent}
 button,input,select,textarea{font:inherit;color:inherit}
 button{min-height:44px;border:0;border-radius:12px;padding:8px 14px;background:var(--card);cursor:pointer;touch-action:manipulation}
